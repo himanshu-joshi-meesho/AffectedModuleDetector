@@ -134,6 +134,96 @@ class AffectedModuleDetectorIntegrationTest {
     }
 
     @Test
+    fun `GIVEN dynamic feature project WHEN plugin is applied THEN unit test task is added`() {
+        // GIVEN
+        tmpFolder.setupAndroidSdkLocation()
+        tmpFolder.newFolder("sample-app")
+        tmpFolder.newFolder("sample-feature")
+        tmpFolder.newFile("settings.gradle").writeText(
+            """
+                |include ':sample-app'
+                |include ':sample-feature'
+            """.trimMargin()
+        )
+
+        tmpFolder.newFile("build.gradle").writeText(
+            """buildscript {
+                |   repositories {
+                |       google()
+                |   }
+                |   dependencies {
+                |       classpath "com.android.tools.build:gradle:8.6.1"
+                |   }
+                |}
+                |plugins {
+                |   id "com.dropbox.affectedmoduledetector"
+                |}
+                |allprojects {
+                |   repositories {
+                |       google()
+                |   }
+                |}""".trimMargin()
+        )
+
+        tmpFolder.newFile("sample-app/build.gradle").writeText(
+            """plugins {
+                |   id 'com.android.application'
+                |}
+                |android {
+                |   namespace 'sample'
+                |   compileSdkVersion 33
+                |   defaultConfig {
+                |       minSdkVersion 21
+                |   }
+                |   dynamicFeatures = [':sample-feature']
+                |}""".trimMargin()
+        )
+
+        tmpFolder.newFolder("sample-app/src/main/")
+        tmpFolder.newFile("sample-app/src/main/AndroidManifest.xml").writeText(
+            """
+                |<manifest>
+                |</manifest>
+            """.trimMargin()
+        )
+
+        tmpFolder.newFile("sample-feature/build.gradle").writeText(
+            """plugins {
+                |   id 'com.android.dynamic-feature'
+                |}
+                |android {
+                |   namespace 'sample.feature'
+                |   compileSdkVersion 33
+                |   defaultConfig {
+                |       minSdkVersion 21
+                |   }
+                |}
+                |dependencies {
+                |   implementation project(':sample-app')
+                |}""".trimMargin()
+        )
+
+        tmpFolder.newFolder("sample-feature/src/main/")
+        tmpFolder.newFile("sample-feature/src/main/AndroidManifest.xml").writeText(
+            """
+                |<manifest>
+                |</manifest>
+            """.trimMargin()
+        )
+
+        // WHEN
+        val result = GradleRunner.create()
+            .withProjectDir(tmpFolder.root)
+            .withPluginClasspath()
+            .withArguments("runAffectedUnitTests", "--dry-run")
+            .build()
+
+        // THEN
+        assertThat(result.output).contains(":sample-feature:testDebugUnitTest SKIPPED")
+        assertThat(result.output).contains(":runAffectedUnitTests SKIPPED")
+    }
+
+    @Test
     fun `GIVEN multiple project with one excluded WHEN plugin is applied THEN tasks has dependencies minus the exclusions`() {
         // GIVEN
         tmpFolder.newFolder("sample-app")
