@@ -1,0 +1,240 @@
+{
+  "built_against_sha": "02bfb7fa5c6e",
+  "built_at": "2026-08-18T10:15:40+00:00",
+  "by_file": {
+    "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleConfiguration.kt": {
+      "87": [
+        "docs/wiki/pages/06-CONFIGURATION.md"
+      ],
+      "AffectedModuleConfiguration": [
+        "docs/wiki/pages/02-PLUGIN-ENTRYPOINT.md",
+        "docs/wiki/pages/05-AFFECTED-LOGIC.md",
+        "docs/wiki/pages/06-CONFIGURATION.md",
+        "docs/wiki/pages/configuration/excluded-modules.md",
+        "docs/wiki/pages/task-types/task-type-system.md"
+      ]
+    },
+    "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetector.kt": {
+      "402": [
+        "docs/wiki/pages/01-OVERVIEW.md",
+        "docs/wiki/pages/02-PLUGIN-ENTRYPOINT.md"
+      ],
+      "510": [
+        "docs/wiki/pages/05-AFFECTED-LOGIC.md",
+        "docs/wiki/pages/configuration/excluded-modules.md"
+      ],
+      "525": [
+        "docs/wiki/pages/05-AFFECTED-LOGIC.md"
+      ],
+      "611": [
+        "docs/wiki/pages/05-AFFECTED-LOGIC.md"
+      ],
+      "63": [
+        "docs/wiki/pages/01-OVERVIEW.md"
+      ],
+      "648": [
+        "docs/wiki/pages/05-AFFECTED-LOGIC.md"
+      ],
+      "91": [
+        "docs/wiki/pages/01-OVERVIEW.md"
+      ],
+      "AffectedModuleDetectorImpl": [
+        "docs/wiki/pages/01-OVERVIEW.md",
+        "docs/wiki/pages/04-MODULE-GRAPH.md",
+        "docs/wiki/pages/05-AFFECTED-LOGIC.md"
+      ]
+    },
+    "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetectorPlugin.kt": {
+      "126": [
+        "docs/wiki/pages/02-PLUGIN-ENTRYPOINT.md",
+        "docs/wiki/pages/06-CONFIGURATION.md"
+      ],
+      "151": [
+        "docs/wiki/pages/01-OVERVIEW.md"
+      ],
+      "157": [
+        "docs/wiki/pages/02-PLUGIN-ENTRYPOINT.md"
+      ],
+      "277": [
+        "docs/wiki/pages/02-PLUGIN-ENTRYPOINT.md"
+      ],
+      "AffectedModuleDetectorPlugin": [
+        "docs/wiki/pages/01-OVERVIEW.md",
+        "docs/wiki/pages/02-PLUGIN-ENTRYPOINT.md"
+      ]
+    },
+    "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleTaskType.kt": {
+      "AffectedModuleTaskType": [
+        "docs/wiki/pages/task-types/task-type-system.md"
+      ]
+    },
+    "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedTestConfiguration.kt": {
+      "9": [
+        "docs/wiki/pages/06-CONFIGURATION.md",
+        "docs/wiki/pages/task-types/task-type-system.md"
+      ]
+    },
+    "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/DependencyTracker.kt": {
+      "68": [
+        "docs/wiki/pages/dfm-support/dynamic-feature-modules.md"
+      ],
+      "DependencyTracker": [
+        "docs/wiki/pages/01-OVERVIEW.md",
+        "docs/wiki/pages/04-MODULE-GRAPH.md",
+        "docs/wiki/pages/dfm-support/dynamic-feature-modules.md"
+      ],
+      "findAllDependents": [
+        "docs/wiki/pages/04-MODULE-GRAPH.md"
+      ]
+    },
+    "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/GitClient.kt": {
+      "118": [
+        "docs/wiki/pages/03-CHANGED-FILE-DETECTION.md"
+      ],
+      "176": [
+        "docs/wiki/pages/03-CHANGED-FILE-DETECTION.md",
+        "docs/wiki/pages/configuration/excluded-modules.md"
+      ],
+      "77": [
+        "docs/wiki/pages/01-OVERVIEW.md",
+        "docs/wiki/pages/03-CHANGED-FILE-DETECTION.md"
+      ]
+    },
+    "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/InternalTaskType.kt": {
+      "3": [
+        "docs/wiki/pages/02-PLUGIN-ENTRYPOINT.md",
+        "docs/wiki/pages/task-types/task-type-system.md"
+      ]
+    },
+    "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/ProjectGraph.kt": {
+      "73": [
+        "docs/wiki/pages/04-MODULE-GRAPH.md"
+      ],
+      "ProjectGraph": [
+        "docs/wiki/pages/01-OVERVIEW.md",
+        "docs/wiki/pages/04-MODULE-GRAPH.md"
+      ],
+      "findContainingProject": [
+        "docs/wiki/pages/04-MODULE-GRAPH.md"
+      ]
+    },
+    "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/CommitShaProvider.kt": {
+      "11": [
+        "docs/wiki/pages/commitshaproviders/commit-sha-strategies.md"
+      ],
+      "CommitShaProvider": [
+        "docs/wiki/pages/commitshaproviders/commit-sha-strategies.md"
+      ]
+    },
+    "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/ForkCommit.kt": {
+      "ForkCommit": [
+        "docs/wiki/pages/03-CHANGED-FILE-DETECTION.md",
+        "docs/wiki/pages/commitshaproviders/commit-sha-strategies.md"
+      ]
+    },
+    "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/PreviousCommit.kt": {
+      "PreviousCommit": [
+        "docs/wiki/pages/03-CHANGED-FILE-DETECTION.md",
+        "docs/wiki/pages/commitshaproviders/commit-sha-strategies.md"
+      ]
+    },
+    "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/SpecifiedBranchCommit.kt": {
+      "SpecifiedBranchCommit": [
+        "docs/wiki/pages/03-CHANGED-FILE-DETECTION.md",
+        "docs/wiki/pages/commitshaproviders/commit-sha-strategies.md"
+      ]
+    },
+    "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/SpecifiedBranchCommitMergeBase.kt": {
+      "SpecifiedBranchCommitMergeBase": [
+        "docs/wiki/pages/03-CHANGED-FILE-DETECTION.md",
+        "docs/wiki/pages/commitshaproviders/commit-sha-strategies.md"
+      ]
+    },
+    "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/SpecifiedRawCommitSha.kt": {
+      "SpecifiedRawCommitSha": [
+        "docs/wiki/pages/03-CHANGED-FILE-DETECTION.md",
+        "docs/wiki/pages/commitshaproviders/commit-sha-strategies.md"
+      ]
+    }
+  },
+  "by_page": {
+    "docs/wiki/pages/01-OVERVIEW.md": [
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetector.kt:402",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetector.kt:63",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetector.kt:91",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetector.kt:AffectedModuleDetectorImpl",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetectorPlugin.kt:151",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetectorPlugin.kt:AffectedModuleDetectorPlugin",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/DependencyTracker.kt:DependencyTracker",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/GitClient.kt:77",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/ProjectGraph.kt:ProjectGraph"
+    ],
+    "docs/wiki/pages/02-PLUGIN-ENTRYPOINT.md": [
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleConfiguration.kt:AffectedModuleConfiguration",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetector.kt:402",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetectorPlugin.kt:126",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetectorPlugin.kt:157",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetectorPlugin.kt:277",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetectorPlugin.kt:AffectedModuleDetectorPlugin",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/InternalTaskType.kt:3"
+    ],
+    "docs/wiki/pages/03-CHANGED-FILE-DETECTION.md": [
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/GitClient.kt:118",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/GitClient.kt:176",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/GitClient.kt:77",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/ForkCommit.kt:ForkCommit",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/PreviousCommit.kt:PreviousCommit",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/SpecifiedBranchCommit.kt:SpecifiedBranchCommit",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/SpecifiedBranchCommitMergeBase.kt:SpecifiedBranchCommitMergeBase",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/SpecifiedRawCommitSha.kt:SpecifiedRawCommitSha"
+    ],
+    "docs/wiki/pages/04-MODULE-GRAPH.md": [
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetector.kt:AffectedModuleDetectorImpl",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/DependencyTracker.kt:DependencyTracker",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/DependencyTracker.kt:findAllDependents",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/ProjectGraph.kt:73",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/ProjectGraph.kt:ProjectGraph",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/ProjectGraph.kt:findContainingProject"
+    ],
+    "docs/wiki/pages/05-AFFECTED-LOGIC.md": [
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleConfiguration.kt:AffectedModuleConfiguration",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetector.kt:510",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetector.kt:525",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetector.kt:611",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetector.kt:648",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetector.kt:AffectedModuleDetectorImpl"
+    ],
+    "docs/wiki/pages/06-CONFIGURATION.md": [
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleConfiguration.kt:87",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleConfiguration.kt:AffectedModuleConfiguration",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetectorPlugin.kt:126",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedTestConfiguration.kt:9"
+    ],
+    "docs/wiki/pages/commitshaproviders/commit-sha-strategies.md": [
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/CommitShaProvider.kt:11",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/CommitShaProvider.kt:CommitShaProvider",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/ForkCommit.kt:ForkCommit",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/PreviousCommit.kt:PreviousCommit",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/SpecifiedBranchCommit.kt:SpecifiedBranchCommit",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/SpecifiedBranchCommitMergeBase.kt:SpecifiedBranchCommitMergeBase",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/commitshaproviders/SpecifiedRawCommitSha.kt:SpecifiedRawCommitSha"
+    ],
+    "docs/wiki/pages/configuration/excluded-modules.md": [
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleConfiguration.kt:AffectedModuleConfiguration",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleDetector.kt:510",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/GitClient.kt:176"
+    ],
+    "docs/wiki/pages/dfm-support/dynamic-feature-modules.md": [
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/DependencyTracker.kt:68",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/DependencyTracker.kt:DependencyTracker"
+    ],
+    "docs/wiki/pages/index.md": [],
+    "docs/wiki/pages/task-types/task-type-system.md": [
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleConfiguration.kt:AffectedModuleConfiguration",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedModuleTaskType.kt:AffectedModuleTaskType",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/AffectedTestConfiguration.kt:9",
+      "affectedmoduledetector/src/main/kotlin/com/dropbox/affectedmoduledetector/InternalTaskType.kt:3"
+    ]
+  },
+  "schema_version": "v0.7.0"
+}
